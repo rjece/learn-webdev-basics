@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms Demo</title>
+</head>
+<body>
+    <h1>Forms Demo</h1>
+    <form action="/tacos">
+        <p><label for="nameinput">Enter your name</label> 
+        <input type="text" name="name" placeholder="Enter your name" id="nameinput"></p>
+
+        <p><label for="passwordinput">Enter your password</label>
+        <input type="password" name="password" placeholder="Enter your password" id="passwordinput"></p>
+
+        <p><label for="colorinput">Choose a color</label>
+        <input type="color" name="color" value="#ff0000" id="colorinput"></p>
+
+         <button>Submit</button>
+        
+    </form>
+
+    <form action="https://www.youtube.com/results">
+        <p><label for ="search">Search Youtube</label>
+        <input type="text" name="search_query" id="search" required minlength="2" maxlength="10" placeholder="Search here"></p>
+        <input type="range" name="results" min="1" max="100" value="10">
+        <textarea name="Requests" id="reqs" cols="30" rows="10" placeholder="type initing"></textarea>
+        <button>Search Youtube</button>
+    </form>
+</body
+</html>

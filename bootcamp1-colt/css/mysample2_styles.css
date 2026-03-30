@@ -1,0 +1,14 @@
+h1{
+    background-color: palegoldenrod;
+    border: 2px solid black;
+    display: inline;
+
+}
+
+span{
+    color: red;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: paleturquoise;
+    border: 1px solid black;
+}

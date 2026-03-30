@@ -1,0 +1,27 @@
+#static #middle {
+    position: static;
+    background-color: rgba(255, 0, 0, 0.5);
+    width: 200px;
+    height: 200px;
+}
+#relative #middle {
+    position: relative;
+    background-color: rgba(0, 255, 0, 0.5);
+    width: 200px;
+    height: 200px;
+}
+#absolute #middle {
+    position: absolute;
+    background-color: rgba(0, 0, 255, 0.5);
+    width: 200px;
+    height: 200px;
+    top: 500px;
+    left: 500px
+}
+
+div{
+    width: 200px;
+    height: 200px;
+    display: inline-block;
+    border : 1px solid black;
+}
